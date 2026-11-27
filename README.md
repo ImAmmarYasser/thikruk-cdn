@@ -19,5 +19,12 @@ To add a voice, put its files under `adhan/<id>/`, add it to `catalog.json` and 
 new files within about five minutes. Copy `catalog.json` into the app's `assets/data/adhan_catalog.json`
 too, so the list shows before the app reaches the server.
 
+## hadith/
+
+- `<book>/<lang>/<section>.json`: one section (chapter) of a hadith book, `lang` being `ara` or `eng`. Books:
+  `bukhari`, `muslim`, `abudawud`, `tirmidhi`, `nasai`, `ibnmajah`, `malik`. Mirrored from the public-domain
+  [hadith-api](https://github.com/fawazahmed0/hadith-api), which the app falls back to if a file is missing here.
+- Refresh with `python3 tool/mirror_hadith.py ~/Projects/thikruk-cdn` from the app's repository.
+
 iOS sounds can be made from an MP3 on a Mac with:
 `afconvert -f caff -d ima4 -c 1 in.mp3 out.caf` (trim to 30 seconds first).
