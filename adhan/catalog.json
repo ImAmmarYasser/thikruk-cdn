@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "muezzins": [
     {
       "id": "tobar",
@@ -845,47 +845,66 @@
       }
     },
     {
-      "id": "basnawi",
-      "name_ar": "أحمد بصنوي",
-      "name_en": "Ahmad Basnawi",
-      "source": "الحرم المكي",
+      "id": "mustafaismail",
+      "name_ar": "مصطفى إسماعيل",
+      "name_en": "Mustafa Ismail",
       "file": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi.mp3",
-        "size": 669741
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mustafaismail.mp3",
+        "size": 665017
       },
       "short": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi_short.mp3",
-        "size": 140559
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mustafaismail_short.mp3",
+        "size": 146329
       },
       "ios_sound": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi.caf",
-        "size": 641018
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mustafaismail.caf",
+        "size": 651966
       },
       "short_ios_sound": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi_short.caf",
-        "size": 207926
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mustafaismail_short.caf",
+        "size": 217038
       }
     },
     {
-      "id": "hadrawi",
-      "name_ar": "فاروق حضراوي",
-      "name_en": "Farouk Hadrawi",
-      "source": "الحرم المكي",
+      "id": "omran",
+      "name_ar": "محمد عمران",
+      "name_en": "Mohamed Omran",
       "file": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi.mp3",
-        "size": 714881
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/omran.mp3",
+        "size": 716844
       },
       "short": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi_short.mp3",
-        "size": 125930
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/omran_short.mp3",
+        "size": 143822
       },
       "ios_sound": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi.caf",
-        "size": 650878
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/omran.caf",
+        "size": 637516
       },
       "short_ios_sound": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi_short.caf",
-        "size": 186846
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/omran_short.caf",
+        "size": 213332
+      }
+    },
+    {
+      "id": "afasy",
+      "name_ar": "مشاري راشد العفاسي",
+      "name_en": "Mishary Rashid Alafasy",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/afasy.mp3",
+        "size": 709738
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/afasy_short.mp3",
+        "size": 145493
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/afasy.caf",
+        "size": 695248
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/afasy_short.caf",
+        "size": 215270
       }
     },
     {
@@ -895,19 +914,233 @@
       "source": "الحرم المكي",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas.mp3",
-        "size": 734525
+        "size": 853516
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas_short.mp3",
-        "size": 154769
+        "size": 174333
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas.caf",
-        "size": 658528
+        "size": 695248
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas_short.caf",
-        "size": 229040
+        "size": 258076
+      }
+    },
+    {
+      "id": "mulla",
+      "name_ar": "علي أحمد ملا",
+      "name_en": "Ali Ahmed Mulla",
+      "source": "الحرم المكي",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla.mp3",
+        "size": 744429
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla_short.mp3",
+        "size": 137552
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla.caf",
+        "size": 656930
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla_short.caf",
+        "size": 204220
+      }
+    },
+    {
+      "id": "basnawi",
+      "name_ar": "أحمد بصنوي",
+      "name_en": "Ahmad Basnawi",
+      "source": "الحرم المكي",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi.mp3",
+        "size": 637431
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi_short.mp3",
+        "size": 134626
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi.caf",
+        "size": 608820
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi_short.caf",
+        "size": 199392
+      }
+    },
+    {
+      "id": "hadrawi",
+      "name_ar": "فاروق حضراوي",
+      "name_en": "Farouk Hadrawi",
+      "source": "الحرم المكي",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi.mp3",
+        "size": 721023
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi_short.mp3",
+        "size": 129611
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi.caf",
+        "size": 655876
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi_short.caf",
+        "size": 192150
+      }
+    },
+    {
+      "id": "saqqaf",
+      "name_ar": "هاشم السقاف",
+      "name_en": "Hashim Al-Saqqaf",
+      "source": "الحرم المكي",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/saqqaf.mp3",
+        "size": 712664
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/saqqaf_short.mp3",
+        "size": 137552
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/saqqaf.caf",
+        "size": 631906
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/saqqaf_short.caf",
+        "size": 204118
+      }
+    },
+    {
+      "id": "khoj",
+      "name_ar": "توفيق خوج",
+      "name_en": "Tawfiq Khoj",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/khoj.mp3",
+        "size": 608174
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/khoj_short.mp3",
+        "size": 108295
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/khoj.caf",
+        "size": 538542
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/khoj_short.caf",
+        "size": 161108
+      }
+    },
+    {
+      "id": "bukhari",
+      "name_ar": "عصام بخاري",
+      "name_en": "Essam Bukhari",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/bukhari.mp3",
+        "size": 738577
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/bukhari_short.mp3",
+        "size": 164719
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/bukhari.caf",
+        "size": 695248
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/bukhari_short.caf",
+        "size": 243558
+      }
+    },
+    {
+      "id": "qassas",
+      "name_ar": "محمد قصاص",
+      "name_en": "Mohammed Qassas",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/qassas.mp3",
+        "size": 963857
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/qassas_short.mp3",
+        "size": 156360
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/qassas.caf",
+        "size": 695248
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/qassas_short.caf",
+        "size": 231590
+      }
+    },
+    {
+      "id": "sraihi",
+      "name_ar": "عبد المجيد السريحي",
+      "name_en": "Abdulmajeed Al-Sraihi",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/sraihi.mp3",
+        "size": 804197
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/sraihi_short.mp3",
+        "size": 168481
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/sraihi.caf",
+        "size": 695248
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/sraihi_short.caf",
+        "size": 249168
+      }
+    },
+    {
+      "id": "shukri",
+      "name_ar": "إياد شكري",
+      "name_en": "Iyad Shukri",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/shukri.mp3",
+        "size": 775776
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/shukri_short.mp3",
+        "size": 140060
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/shukri.caf",
+        "size": 695248
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/shukri_short.caf",
+        "size": 207552
+      }
+    },
+    {
+      "id": "nufais",
+      "name_ar": "أحمد النفيس",
+      "name_en": "Ahmad Al-Nufais",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/nufais.mp3",
+        "size": 783299
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/nufais_short.mp3",
+        "size": 130865
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/nufais.caf",
+        "size": 695248
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/nufais_short.caf",
+        "size": 193884
       }
     },
     {
