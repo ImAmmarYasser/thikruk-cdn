@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "muezzins": [
     {
       "id": "tobar",
@@ -913,7 +913,7 @@
       "name_en": "Majed Abbas",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas.mp3",
-        "size": 853516
+        "size": 832618
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas_short.mp3",
@@ -934,19 +934,19 @@
       "name_en": "Ali Ahmed Mulla",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla.mp3",
-        "size": 740667
+        "size": 644119
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla_short.mp3",
-        "size": 133791
+        "size": 123759
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla.caf",
-        "size": 574208
+        "size": 573698
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla_short.caf",
-        "size": 198168
+        "size": 183922
       }
     },
     {
@@ -1018,7 +1018,7 @@
       "name_en": "Tawfiq Khoj",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/khoj.mp3",
-        "size": 608174
+        "size": 600233
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/khoj_short.mp3",
@@ -1081,7 +1081,7 @@
       "name_en": "Abdulmajeed Al-Sraihi",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/sraihi.mp3",
-        "size": 804197
+        "size": 786643
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/sraihi_short.mp3",
@@ -1102,7 +1102,7 @@
       "name_en": "Iyad Shukri",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/shukri.mp3",
-        "size": 775776
+        "size": 749444
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/shukri_short.mp3",
