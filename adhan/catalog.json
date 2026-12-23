@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "muezzins": [
     {
       "id": "tobar",
@@ -116,15 +116,15 @@
       "name_en": "Mustafa Ismail",
       "full": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/mustafaismail/full.mp3",
-        "size": 3122199
+        "size": 3008514
       },
       "takbeer": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/mustafaismail/takbeer.mp3",
-        "size": 222816
+        "size": 351547
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/mustafaismail/takbeer.caf",
-        "size": 328830
+        "size": 517190
       }
     },
     {
@@ -387,15 +387,15 @@
       "name_en": "Turki Al-Hasani",
       "full": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/alhasani/full.mp3",
-        "size": 3258871
+        "size": 3190326
       },
       "takbeer": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/alhasani/takbeer.mp3",
-        "size": 451439
+        "size": 382894
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/alhasani/takbeer.caf",
-        "size": 663628
+        "size": 562886
       },
       "fajr_full": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/alhasani/fajr_full.mp3",
@@ -515,15 +515,15 @@
       },
       "fajr_full": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/shahat/fajr_full.mp3",
-        "size": 3238809
+        "size": 3214568
       },
       "fajr_takbeer": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/shahat/fajr_takbeer.mp3",
-        "size": 319364
+        "size": 295541
       },
       "fajr_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/shahat/fajr_takbeer.caf",
-        "size": 470338
+        "size": 435182
       }
     },
     {
