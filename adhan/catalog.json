@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "muezzins": [
     {
       "id": "tobar",
@@ -819,6 +819,63 @@
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/dua/haram.mp3",
         "size": 278404
+      }
+    }
+  ],
+  "iqama_voices": [
+    {
+      "id": "basnawi",
+      "name_ar": "أحمد بصنوي",
+      "name_en": "Ahmad Basnawi",
+      "source": "الحرم المكي",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/basnawi.mp3",
+        "size": 669741
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/basnawi.caf",
+        "size": 641018
+      }
+    },
+    {
+      "id": "hadrawi",
+      "name_ar": "فاروق حضراوي",
+      "name_en": "Farouk Hadrawi",
+      "source": "الحرم المكي",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/hadrawi.mp3",
+        "size": 714881
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/hadrawi.caf",
+        "size": 650878
+      }
+    },
+    {
+      "id": "abbas",
+      "name_ar": "ماجد عباس",
+      "name_en": "Majed Abbas",
+      "source": "الحرم المكي",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/abbas.mp3",
+        "size": 734525
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/abbas.caf",
+        "size": 658528
+      }
+    },
+    {
+      "id": "labban",
+      "name_ar": "فيصل اللبان",
+      "name_en": "Faisal Al-Labban",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/labban.mp3",
+        "size": 777049
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/labban.caf",
+        "size": 622386
       }
     }
   ]
