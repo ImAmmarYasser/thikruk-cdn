@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "muezzins": [
     {
       "id": "tobar",
@@ -829,11 +829,11 @@
       "name_en": "Ahmad Basnawi",
       "source": "الحرم المكي",
       "file": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/basnawi.mp3",
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi.mp3",
         "size": 669741
       },
       "ios_sound": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/basnawi.caf",
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi.caf",
         "size": 641018
       }
     },
@@ -843,11 +843,11 @@
       "name_en": "Farouk Hadrawi",
       "source": "الحرم المكي",
       "file": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/hadrawi.mp3",
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi.mp3",
         "size": 714881
       },
       "ios_sound": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/hadrawi.caf",
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi.caf",
         "size": 650878
       }
     },
@@ -857,11 +857,11 @@
       "name_en": "Majed Abbas",
       "source": "الحرم المكي",
       "file": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/abbas.mp3",
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas.mp3",
         "size": 734525
       },
       "ios_sound": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/abbas.caf",
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas.caf",
         "size": 658528
       }
     },
@@ -870,11 +870,11 @@
       "name_ar": "فيصل اللبان",
       "name_en": "Faisal Al-Labban",
       "file": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/labban.mp3",
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/labban.mp3",
         "size": 777049
       },
       "ios_sound": {
-        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/adhan/iqama/labban.caf",
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/labban.caf",
         "size": 622386
       }
     }

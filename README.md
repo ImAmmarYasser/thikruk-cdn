@@ -14,12 +14,16 @@ Files the Thikruk app downloads on demand, served straight from GitHub:
 - `<id>/…`: each muezzin's recordings: `full.mp3`, `takbeer.mp3`, `takbeer.caf`, and the same with a
   `fajr_` prefix for Fajr's adhan.
 - `dua/<id>.mp3`: the supplication after the adhan.
-- `iqama/<id>.mp3` and `iqama/<id>.caf`: the iqama, listed under `iqama_voices` (`id`, `name_ar`, `name_en`,
-  `source`, `file`, `ios_sound`). The CAF starts at «حي على الصلاة» so it fits iOS's 30 seconds.
 
 To add a voice, put its files under `adhan/<id>/`, add it to `catalog.json` and push; GitHub serves the
 new files within about five minutes. Copy `catalog.json` into the app's `assets/data/adhan_catalog.json`
 too, so the list shows before the app reaches the server.
+
+## iqama/
+
+- `<id>.mp3` (Android) and `<id>.caf` (iOS): the iqama, listed under `iqama_voices` in `adhan/catalog.json`
+  (`id`, `name_ar`, `name_en`, `source`, `file`, `ios_sound`). The CAF starts at «حي على الصلاة» so it fits
+  iOS's 30 seconds.
 
 ## hadith/
 
