@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "muezzins": [
     {
       "id": "tobar",
@@ -823,6 +823,27 @@
     }
   ],
   "iqama_voices": [
+    {
+      "id": "hosary",
+      "name_ar": "محمود خليل الحصري",
+      "name_en": "Mahmoud Khalil Al-Hussary",
+      "file": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hosary.mp3",
+        "size": 675048
+      },
+      "short": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hosary_short.mp3",
+        "size": 133373
+      },
+      "ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hosary.caf",
+        "size": 611710
+      },
+      "short_ios_sound": {
+        "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hosary_short.caf",
+        "size": 197624
+      }
+    },
     {
       "id": "basnawi",
       "name_ar": "أحمد بصنوي",
