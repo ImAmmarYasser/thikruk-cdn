@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "muezzins": [
     {
       "id": "tobar",
@@ -829,19 +829,19 @@
       "name_en": "Mahmoud Khalil Al-Hussary",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hosary.mp3",
-        "size": 675048
+        "size": 471502
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hosary_short.mp3",
-        "size": 133373
+        "size": 81128
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hosary.caf",
-        "size": 611710
+        "size": 420528
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hosary_short.caf",
-        "size": 197624
+        "size": 121226
       }
     },
     {
@@ -911,7 +911,6 @@
       "id": "abbas",
       "name_ar": "ماجد عباس",
       "name_en": "Majed Abbas",
-      "source": "الحرم المكي",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas.mp3",
         "size": 853516
@@ -933,51 +932,48 @@
       "id": "mulla",
       "name_ar": "علي أحمد ملا",
       "name_en": "Ali Ahmed Mulla",
-      "source": "الحرم المكي",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla.mp3",
-        "size": 744429
+        "size": 740667
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla_short.mp3",
-        "size": 137552
+        "size": 133791
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla.caf",
-        "size": 656930
+        "size": 574208
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/mulla_short.caf",
-        "size": 204220
+        "size": 198168
       }
     },
     {
       "id": "basnawi",
       "name_ar": "أحمد بصنوي",
       "name_en": "Ahmad Basnawi",
-      "source": "الحرم المكي",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi.mp3",
-        "size": 637431
+        "size": 728128
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi_short.mp3",
-        "size": 134626
+        "size": 146329
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi.caf",
-        "size": 608820
+        "size": 695248
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/basnawi_short.caf",
-        "size": 199392
+        "size": 216528
       }
     },
     {
       "id": "hadrawi",
       "name_ar": "فاروق حضراوي",
       "name_en": "Farouk Hadrawi",
-      "source": "الحرم المكي",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/hadrawi.mp3",
         "size": 721023
@@ -999,22 +995,21 @@
       "id": "saqqaf",
       "name_ar": "هاشم السقاف",
       "name_en": "Hashim Al-Saqqaf",
-      "source": "الحرم المكي",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/saqqaf.mp3",
-        "size": 712664
+        "size": 846411
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/saqqaf_short.mp3",
-        "size": 137552
+        "size": 160122
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/saqqaf.caf",
-        "size": 631906
+        "size": 695248
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/saqqaf_short.caf",
-        "size": 204118
+        "size": 236996
       }
     },
     {
