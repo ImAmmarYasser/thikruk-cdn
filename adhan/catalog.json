@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "muezzins": [
     {
       "id": "tobar",
@@ -921,7 +921,7 @@
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas.caf",
-        "size": 695248
+        "size": 630512
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/abbas_short.caf",
@@ -1018,19 +1018,19 @@
       "name_en": "Tawfiq Khoj",
       "file": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/khoj.mp3",
-        "size": 600233
+        "size": 586858
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/khoj_short.mp3",
-        "size": 108295
+        "size": 113728
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/khoj.caf",
-        "size": 538542
+        "size": 518822
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/khoj_short.caf",
-        "size": 161108
+        "size": 169268
       }
     },
     {
@@ -1064,15 +1064,15 @@
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/qassas_short.mp3",
-        "size": 156360
+        "size": 181856
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/qassas.caf",
-        "size": 695248
+        "size": 668694
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/qassas_short.caf",
-        "size": 231590
+        "size": 268616
       }
     },
     {
@@ -1089,7 +1089,7 @@
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/sraihi.caf",
-        "size": 695248
+        "size": 691134
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/sraihi_short.caf",
@@ -1148,7 +1148,7 @@
       },
       "short": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/labban_short.mp3",
-        "size": 154759
+        "size": 152252
       },
       "ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/labban.caf",
@@ -1156,7 +1156,7 @@
       },
       "short_ios_sound": {
         "url": "https://raw.githubusercontent.com/ImAmmarYasser/thikruk-cdn/main/iqama/labban_short.caf",
-        "size": 229040
+        "size": 225504
       }
     }
   ]
