@@ -21,8 +21,9 @@ too, so the list shows before the app reaches the server.
 
 ## iqama/
 
-- `<id>.mp3` (Android) and `<id>.caf` (iOS): the iqama, listed under `iqama_voices` in `adhan/catalog.json`
-  (`id`, `name_ar`, `name_en`, `source`, `file`, `ios_sound`). The CAF starts at «حي على الصلاة» so it fits
+- `<id>.mp3` (Android) and `<id>.caf` (iOS): the whole iqama; `<id>_short.mp3` and `<id>_short.caf`: «قد قامت
+  الصلاة» twice only. Listed under `iqama_voices` in `adhan/catalog.json` (`id`, `name_ar`, `name_en`, `source`,
+  `file`, `short`, `ios_sound`, `short_ios_sound`). The whole iqama's CAF starts at «حي على الصلاة» so it fits
   iOS's 30 seconds.
 
 ## hadith/
