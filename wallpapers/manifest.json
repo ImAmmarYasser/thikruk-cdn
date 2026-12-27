@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "base": "wallpapers",
  "sizes": {
   "full": [
@@ -22,14 +22,6 @@
    "text": "light",
    "dim": 0.12,
    "dominant": "#4f5a7d",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "aurora_pattern_purple",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#1d1432",
    "accent": "#e8c48a"
   },
   {
@@ -89,36 +81,12 @@
    "accent": "#e8c48a"
   },
   {
-   "id": "forest_fog",
-   "category": "nature",
-   "text": "dark",
-   "dim": 0.42,
-   "dominant": "#9aa59e",
-   "accent": "#6f817a"
-  },
-  {
    "id": "full_moon_sea",
    "category": "night",
    "text": "light",
    "dim": 0.12,
    "dominant": "#30384e",
    "accent": "#e8c48a"
-  },
-  {
-   "id": "golden_rays_sea",
-   "category": "nature",
-   "text": "light",
-   "dim": 0.5,
-   "dominant": "#9d7264",
-   "accent": "#e7a275"
-  },
-  {
-   "id": "green_dome_dawn",
-   "category": "mosques",
-   "text": "dark",
-   "dim": 0.5,
-   "dominant": "#848690",
-   "accent": "#5a7281"
   },
   {
    "id": "lanterns_ramadan",
@@ -129,36 +97,12 @@
    "accent": "#dca14a"
   },
   {
-   "id": "line_mosque_cream",
-   "category": "mosques",
-   "text": "dark",
-   "dim": 0.1,
-   "dominant": "#f4eadc",
-   "accent": "#7a4529"
-  },
-  {
    "id": "lone_tree_stars",
    "category": "night",
    "text": "light",
    "dim": 0.12,
    "dominant": "#14142b",
    "accent": "#e8c48a"
-  },
-  {
-   "id": "mihrab_lamp",
-   "category": "mosques",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#26190f",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "minaret_birds",
-   "category": "mosques",
-   "text": "dark",
-   "dim": 0.21,
-   "dominant": "#b5c1cd",
-   "accent": "#5d80af"
   },
   {
    "id": "minimal_night",
@@ -209,14 +153,6 @@
    "accent": "#ee8654"
   },
   {
-   "id": "orbit_cosmic",
-   "category": "night",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#16112a",
-   "accent": "#e8c48a"
-  },
-  {
    "id": "palm_grove_dawn",
    "category": "nature",
    "text": "light",
@@ -233,68 +169,12 @@
    "accent": "#7a4529"
   },
   {
-   "id": "pattern_app_brown",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#4f2e22",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "pattern_black_gold",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#100d08",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "pattern_maroon_gold",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#4a151c",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "pattern_teal_copper",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#193c3e",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "pattern_terracotta",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.24,
-   "dominant": "#9f553d",
-   "accent": "#bb684a"
-  },
-  {
-   "id": "pigeons_dawn_dome",
-   "category": "mosques",
-   "text": "dark",
-   "dim": 0.1,
-   "dominant": "#bcb3b2",
-   "accent": "#7a4529"
-  },
-  {
    "id": "ramadan_big_crescent",
    "category": "ramadan",
    "text": "light",
    "dim": 0.12,
    "dominant": "#3d2a3e",
    "accent": "#e3ae52"
-  },
-  {
-   "id": "ramadan_garland_pastel",
-   "category": "ramadan",
-   "text": "dark",
-   "dim": 0.1,
-   "dominant": "#f7e8df",
-   "accent": "#7a4529"
   },
   {
    "id": "ramadan_lanterns_floor",
@@ -401,14 +281,6 @@
    "accent": "#a27851"
   },
   {
-   "id": "tpl_mashrabiya",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#633f29",
-   "accent": "#e8c48a"
-  },
-  {
    "id": "tpl_minarets",
    "category": "mosques",
    "text": "light",
@@ -449,35 +321,11 @@
    "accent": "#7a4529"
   },
   {
-   "id": "tpl_rosette",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#2a1a19",
-   "accent": "#e8c48a"
-  },
-  {
    "id": "tpl_shapes",
    "category": "simple",
    "text": "dark",
    "dim": 0.1,
    "dominant": "#f5ebe0",
-   "accent": "#7a4529"
-  },
-  {
-   "id": "tpl_star",
-   "category": "patterns",
-   "text": "dark",
-   "dim": 0.1,
-   "dominant": "#f3e5d5",
-   "accent": "#7a4529"
-  },
-  {
-   "id": "tpl_zellige",
-   "category": "patterns",
-   "text": "dark",
-   "dim": 0.1,
-   "dominant": "#f4ebdf",
    "accent": "#7a4529"
   }
  ]
