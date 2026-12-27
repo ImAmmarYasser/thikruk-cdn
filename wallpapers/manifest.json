@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "base": "wallpapers",
  "sizes": {
   "full": [
@@ -22,14 +22,6 @@
    "text": "light",
    "dim": 0.12,
    "dominant": "#4f5a7d",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "arch_window_night",
-   "category": "mosques",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#211d25",
    "accent": "#e8c48a"
   },
   {
@@ -113,14 +105,6 @@
    "accent": "#e8c48a"
   },
   {
-   "id": "golden_dunes",
-   "category": "nature",
-   "text": "light",
-   "dim": 0.4,
-   "dominant": "#9d5747",
-   "accent": "#ed8b4f"
-  },
-  {
    "id": "golden_rays_sea",
    "category": "nature",
    "text": "light",
@@ -137,28 +121,12 @@
    "accent": "#5a7281"
   },
   {
-   "id": "ink_wash_teal",
-   "category": "simple",
-   "text": "dark",
-   "dim": 0.21,
-   "dominant": "#a8b8b5",
-   "accent": "#566566"
-  },
-  {
    "id": "lanterns_ramadan",
    "category": "ramadan",
    "text": "light",
    "dim": 0.12,
    "dominant": "#4a3133",
    "accent": "#dca14a"
-  },
-  {
-   "id": "light_rays_clouds",
-   "category": "nature",
-   "text": "dark",
-   "dim": 0.29,
-   "dominant": "#b1c0cc",
-   "accent": "#31537d"
   },
   {
    "id": "line_mosque_cream",
@@ -193,14 +161,6 @@
    "accent": "#5d80af"
   },
   {
-   "id": "minimal_dusk_gold",
-   "category": "simple",
-   "text": "light",
-   "dim": 0.27,
-   "dominant": "#8f696e",
-   "accent": "#ebb38f"
-  },
-  {
    "id": "minimal_night",
    "category": "simple",
    "text": "light",
@@ -223,14 +183,6 @@
    "dim": 0.5,
    "dominant": "#7e7a94",
    "accent": "#e8c48a"
-  },
-  {
-   "id": "moon_phases",
-   "category": "night",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#262735",
-   "accent": "#918d88"
   },
   {
    "id": "night_crescent_mosque",
@@ -262,14 +214,6 @@
    "text": "light",
    "dim": 0.12,
    "dominant": "#16112a",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "ornament_emblem",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#152529",
    "accent": "#e8c48a"
   },
   {
@@ -305,43 +249,11 @@
    "accent": "#e8c48a"
   },
   {
-   "id": "pattern_emerald",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#123a2f",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "pattern_hex_blue",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#182a4d",
-   "accent": "#e8c48a"
-  },
-  {
    "id": "pattern_maroon_gold",
    "category": "patterns",
    "text": "light",
    "dim": 0.12,
    "dominant": "#4a151c",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "pattern_midnight_rosette",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#181532",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "pattern_navy_gold",
-   "category": "patterns",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#1a243c",
    "accent": "#e8c48a"
   },
   {
@@ -369,14 +281,6 @@
    "accent": "#7a4529"
   },
   {
-   "id": "prayer_rug",
-   "category": "mosques",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#453d34",
-   "accent": "#e8c48a"
-  },
-  {
    "id": "ramadan_big_crescent",
    "category": "ramadan",
    "text": "light",
@@ -401,27 +305,11 @@
    "accent": "#d69b4e"
   },
   {
-   "id": "ramadan_window_city",
-   "category": "ramadan",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#271e26",
-   "accent": "#e8c48a"
-  },
-  {
    "id": "reflection_lake_mosque",
    "category": "mosques",
    "text": "light",
    "dim": 0.47,
    "dominant": "#78728b",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "sahel_mud_mosque",
-   "category": "mosques",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#332735",
    "accent": "#e8c48a"
   },
   {
@@ -441,27 +329,11 @@
    "accent": "#e8c48a"
   },
   {
-   "id": "single_lantern",
-   "category": "ramadan",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#452c15",
-   "accent": "#d19945"
-  },
-  {
    "id": "skyline_ramadan_lights",
    "category": "ramadan",
    "text": "light",
    "dim": 0.12,
    "dominant": "#291c31",
-   "accent": "#e8c48a"
-  },
-  {
-   "id": "snowy_peaks_crescent",
-   "category": "night",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#2f436a",
    "accent": "#e8c48a"
   },
   {
@@ -487,14 +359,6 @@
    "dim": 0.12,
    "dominant": "#613824",
    "accent": "#e8c48a"
-  },
-  {
-   "id": "tpl_crescent",
-   "category": "night",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#352836",
-   "accent": "#89735a"
   },
   {
    "id": "tpl_dunes",
