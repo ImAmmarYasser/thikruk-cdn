@@ -1,0 +1,620 @@
+{
+ "version": 1,
+ "base": "wallpapers",
+ "sizes": {
+  "full": [
+   2400,
+   5200
+  ],
+  "preview": [
+   1080,
+   2340
+  ],
+  "thumb": [
+   360,
+   780
+  ]
+ },
+ "items": [
+  {
+   "id": "above_clouds_crescent",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#4f5a7d",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "arch_window_night",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#211d25",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "aurora_pattern_purple",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#1d1432",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "aurora_snow_mosque",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#3b4b5b",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "birds_sunset_sea",
+   "category": "nature",
+   "text": "light",
+   "dim": 0.46,
+   "dominant": "#a06364",
+   "accent": "#fa9c64"
+  },
+  {
+   "id": "bosphorus_mosque",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.47,
+   "dominant": "#836c7a",
+   "accent": "#f1b596"
+  },
+  {
+   "id": "caravan_sunset",
+   "category": "nature",
+   "text": "light",
+   "dim": 0.36,
+   "dominant": "#834a45",
+   "accent": "#ef8d54"
+  },
+  {
+   "id": "dawn_minarets",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.4,
+   "dominant": "#6a556c",
+   "accent": "#f1c298"
+  },
+  {
+   "id": "desert_night_milkyway",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#14142b",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "eid_fireworks",
+   "category": "ramadan",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#150e2b",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "forest_fog",
+   "category": "nature",
+   "text": "dark",
+   "dim": 0.42,
+   "dominant": "#9aa59e",
+   "accent": "#6f817a"
+  },
+  {
+   "id": "full_moon_sea",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#30384e",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "golden_dunes",
+   "category": "nature",
+   "text": "light",
+   "dim": 0.4,
+   "dominant": "#9d5747",
+   "accent": "#ed8b4f"
+  },
+  {
+   "id": "golden_rays_sea",
+   "category": "nature",
+   "text": "light",
+   "dim": 0.5,
+   "dominant": "#9d7264",
+   "accent": "#e7a275"
+  },
+  {
+   "id": "green_dome_dawn",
+   "category": "mosques",
+   "text": "dark",
+   "dim": 0.5,
+   "dominant": "#848690",
+   "accent": "#5a7281"
+  },
+  {
+   "id": "ink_wash_teal",
+   "category": "simple",
+   "text": "dark",
+   "dim": 0.21,
+   "dominant": "#a8b8b5",
+   "accent": "#566566"
+  },
+  {
+   "id": "lanterns_ramadan",
+   "category": "ramadan",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#4a3133",
+   "accent": "#dca14a"
+  },
+  {
+   "id": "light_rays_clouds",
+   "category": "nature",
+   "text": "dark",
+   "dim": 0.29,
+   "dominant": "#b1c0cc",
+   "accent": "#31537d"
+  },
+  {
+   "id": "line_mosque_cream",
+   "category": "mosques",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#f4eadc",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "lone_tree_stars",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#14142b",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "mihrab_lamp",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#26190f",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "minaret_birds",
+   "category": "mosques",
+   "text": "dark",
+   "dim": 0.21,
+   "dominant": "#b5c1cd",
+   "accent": "#5d80af"
+  },
+  {
+   "id": "minimal_dusk_gold",
+   "category": "simple",
+   "text": "light",
+   "dim": 0.27,
+   "dominant": "#8f696e",
+   "accent": "#ebb38f"
+  },
+  {
+   "id": "minimal_night",
+   "category": "simple",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#090e1f",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "minimal_sage",
+   "category": "simple",
+   "text": "dark",
+   "dim": 0.5,
+   "dominant": "#aab7a3",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "misty_mountains_fajr",
+   "category": "nature",
+   "text": "light",
+   "dim": 0.5,
+   "dominant": "#7e7a94",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "moon_phases",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#262735",
+   "accent": "#918d88"
+  },
+  {
+   "id": "night_crescent_mosque",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#27253c",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "night_oasis_pond",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#1c2340",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "oasis_sunset",
+   "category": "nature",
+   "text": "light",
+   "dim": 0.29,
+   "dominant": "#763e44",
+   "accent": "#ee8654"
+  },
+  {
+   "id": "orbit_cosmic",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#16112a",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "ornament_emblem",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#152529",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "palm_grove_dawn",
+   "category": "nature",
+   "text": "light",
+   "dim": 0.52,
+   "dominant": "#92818a",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "pastel_lanterns",
+   "category": "ramadan",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#f6e4da",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "pattern_app_brown",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#4f2e22",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "pattern_black_gold",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#100d08",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "pattern_emerald",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#123a2f",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "pattern_hex_blue",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#182a4d",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "pattern_maroon_gold",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#4a151c",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "pattern_midnight_rosette",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#181532",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "pattern_navy_gold",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#1a243c",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "pattern_teal_copper",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#193c3e",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "pattern_terracotta",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.24,
+   "dominant": "#9f553d",
+   "accent": "#bb684a"
+  },
+  {
+   "id": "pigeons_dawn_dome",
+   "category": "mosques",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#bcb3b2",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "prayer_rug",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#453d34",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "ramadan_big_crescent",
+   "category": "ramadan",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#3d2a3e",
+   "accent": "#e3ae52"
+  },
+  {
+   "id": "ramadan_garland_pastel",
+   "category": "ramadan",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#f7e8df",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "ramadan_lanterns_floor",
+   "category": "ramadan",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#4b3028",
+   "accent": "#d69b4e"
+  },
+  {
+   "id": "ramadan_window_city",
+   "category": "ramadan",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#271e26",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "reflection_lake_mosque",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.47,
+   "dominant": "#78728b",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "sahel_mud_mosque",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#332735",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "sea_sunrise_minaret",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.45,
+   "dominant": "#876a72",
+   "accent": "#f8bf93"
+  },
+  {
+   "id": "shooting_stars_dunes",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#181837",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "single_lantern",
+   "category": "ramadan",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#452c15",
+   "accent": "#d19945"
+  },
+  {
+   "id": "skyline_ramadan_lights",
+   "category": "ramadan",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#291c31",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "snowy_peaks_crescent",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#2f436a",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "suhoor_sky",
+   "category": "ramadan",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#2d3050",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "tpl_bloom",
+   "category": "simple",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#f3e4d5",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "tpl_bold",
+   "category": "simple",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#613824",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "tpl_crescent",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#352836",
+   "accent": "#89735a"
+  },
+  {
+   "id": "tpl_dunes",
+   "category": "nature",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#edd6bf",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "tpl_dusk",
+   "category": "simple",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#713f34",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "tpl_frame",
+   "category": "simple",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#edd7bc",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "tpl_ink",
+   "category": "simple",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#eee3d3",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "tpl_lanterns",
+   "category": "ramadan",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#2d1d23",
+   "accent": "#a27851"
+  },
+  {
+   "id": "tpl_mashrabiya",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#633f29",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "tpl_minarets",
+   "category": "mosques",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#221b2b",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "tpl_night",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#1f1824",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "tpl_oasis",
+   "category": "night",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#2c2332",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "tpl_orbit",
+   "category": "simple",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#f5eadc",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "tpl_ribbon",
+   "category": "simple",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#eeddcd",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "tpl_rosette",
+   "category": "patterns",
+   "text": "light",
+   "dim": 0.12,
+   "dominant": "#2a1a19",
+   "accent": "#e8c48a"
+  },
+  {
+   "id": "tpl_shapes",
+   "category": "simple",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#f5ebe0",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "tpl_star",
+   "category": "patterns",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#f3e5d5",
+   "accent": "#7a4529"
+  },
+  {
+   "id": "tpl_zellige",
+   "category": "patterns",
+   "text": "dark",
+   "dim": 0.1,
+   "dominant": "#f4ebdf",
+   "accent": "#7a4529"
+  }
+ ]
+}
