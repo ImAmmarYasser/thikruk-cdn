@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "base": "wallpapers",
  "sizes": {
   "full": [
@@ -25,28 +25,12 @@
    "accent": "#e8c48a"
   },
   {
-   "id": "aurora_snow_mosque",
-   "category": "mosques",
-   "text": "light",
-   "dim": 0.12,
-   "dominant": "#3b4b5b",
-   "accent": "#e8c48a"
-  },
-  {
    "id": "birds_sunset_sea",
    "category": "nature",
    "text": "light",
    "dim": 0.46,
    "dominant": "#a06364",
    "accent": "#fa9c64"
-  },
-  {
-   "id": "bosphorus_mosque",
-   "category": "mosques",
-   "text": "light",
-   "dim": 0.47,
-   "dominant": "#836c7a",
-   "accent": "#f1b596"
   },
   {
    "id": "caravan_sunset",
@@ -113,14 +97,6 @@
    "accent": "#e8c48a"
   },
   {
-   "id": "minimal_sage",
-   "category": "simple",
-   "text": "dark",
-   "dim": 0.5,
-   "dominant": "#aab7a3",
-   "accent": "#7a4529"
-  },
-  {
    "id": "misty_mountains_fajr",
    "category": "nature",
    "text": "light",
@@ -161,14 +137,6 @@
    "accent": "#e8c48a"
   },
   {
-   "id": "pastel_lanterns",
-   "category": "ramadan",
-   "text": "dark",
-   "dim": 0.1,
-   "dominant": "#f6e4da",
-   "accent": "#7a4529"
-  },
-  {
    "id": "ramadan_big_crescent",
    "category": "ramadan",
    "text": "light",
@@ -183,14 +151,6 @@
    "dim": 0.12,
    "dominant": "#4b3028",
    "accent": "#d69b4e"
-  },
-  {
-   "id": "reflection_lake_mosque",
-   "category": "mosques",
-   "text": "light",
-   "dim": 0.47,
-   "dominant": "#78728b",
-   "accent": "#e8c48a"
   },
   {
    "id": "sea_sunrise_minaret",
@@ -255,14 +215,6 @@
    "dim": 0.12,
    "dominant": "#713f34",
    "accent": "#e8c48a"
-  },
-  {
-   "id": "tpl_frame",
-   "category": "simple",
-   "text": "dark",
-   "dim": 0.1,
-   "dominant": "#edd7bc",
-   "accent": "#7a4529"
   },
   {
    "id": "tpl_ink",
