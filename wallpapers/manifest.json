@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "base": "wallpapers",
  "sizes": {
   "full": [
@@ -13,6 +13,14 @@
   "thumb": [
    360,
    780
+  ],
+  "preview_square": [
+   1080,
+   1080
+  ],
+  "preview_post": [
+   1080,
+   1440
   ]
  },
  "items": [
@@ -280,5 +288,15 @@
    "dominant": "#f5ebe0",
    "accent": "#7a4529"
   }
- ]
+ ],
+ "shapes": {
+  "square": [
+   2400,
+   2400
+  ],
+  "post": [
+   2400,
+   3200
+  ]
+ }
 }
