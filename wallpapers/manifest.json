@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "base": "wallpapers",
  "sizes": {
   "full": [
@@ -98,7 +98,7 @@
   },
   {
    "id": "minimal_night",
-   "category": "simple",
+   "category": "night",
    "text": "light",
    "dim": 0.12,
    "dominant": "#090e1f",

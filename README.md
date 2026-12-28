@@ -33,5 +33,24 @@ too, so the list shows before the app reaches the server.
   [hadith-api](https://github.com/fawazahmed0/hadith-api), which the app falls back to if a file is missing here.
 - Refresh with `python3 tool/mirror_hadith.py ~/Projects/thikruk-cdn` from the app's repository.
 
+## wallpapers/
+
+Islamic wallpapers, also used as the backgrounds of share images and recitation videos. All designs are our
+own (no stock photos).
+
+- `full/<id>.png` (2400×5200), `preview/<id>.webp` (1080×2340), `thumb/<id>.webp` (360×780): the story
+  (9:19.5) version. Full images stay PNG so gradients don't band.
+- `square/full/<id>.png` (2400×2400) and `square/preview/<id>.webp` (1080×1080): the same design laid out
+  for square posts.
+- `post/full/<id>.png` (2400×3200) and `post/preview/<id>.webp` (1080×1440): the same for 3:4 posts.
+- `manifest.json`: `version` (raise it with every change), `base`, `sizes`, `shapes`, and `items`, one per
+  design: `id`, `category` (`mosques`, `night`, `ramadan`, `nature` or `simple`), `text` (`light` or `dark`,
+  the text colour that reads on it), `dim` (default darkening, 0–1), `dominant` and `accent` (hex colours).
+
+The app's list lives in code (`lib/src/core/constants/wallpaper_catalog.dart`), and the thumbnails are
+bundled in the app (`assets/wallpapers/thumbs/`). When adding or changing a design, update the files
+here, `manifest.json` and the catalog together. Every design needs all three shapes, each in full and
+preview.
+
 iOS sounds can be made from an MP3 on a Mac with:
 `afconvert -f caff -d ima4 -c 1 in.mp3 out.caf` (trim to 30 seconds first).
